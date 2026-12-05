@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="shortcut icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+
+
+    <title>39 116 Dessins à Colorier Gratuits à Imprimer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            background-size: 200% 200%;
+            animation: gradientShift 15s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+        
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .floating-shapes {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        .shape {
+            position: absolute;
+            opacity: 0.15;
+            animation: float 20s infinite ease-in-out;
+        }
+        
+        .shape:nth-child(1) {
+            width: 80px;
+            height: 80px;
+            background: white;
+            border-radius: 50%;
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+        
+        .shape:nth-child(2) {
+            width: 60px;
+            height: 60px;
+            background: white;
+            border-radius: 30%;
+            top: 60%;
+            left: 80%;
+            animation-delay: 2s;
+            animation-duration: 15s;
+        }
+        
+        .shape:nth-child(3) {
+            width: 100px;
+            height: 100px;
+            background: white;
+            border-radius: 20%;
+            top: 80%;
+            left: 20%;
+            animation-delay: 4s;
+            animation-duration: 25s;
+        }
+        
+        .shape:nth-child(4) {
+            width: 70px;
+            height: 70px;
+            background: white;
+            border-radius: 50%;
+            top: 30%;
+            left: 70%;
+            animation-delay: 1s;
+            animation-duration: 18s;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            25% { transform: translateY(-30px) rotate(90deg); }
+            50% { transform: translateY(0) rotate(180deg); }
+            75% { transform: translateY(30px) rotate(270deg); }
+        }
+        
+        .container {
+            background: white;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 1000px;
+            padding: 60px 50px;
+            text-align: center;
+            animation: fadeInUp 0.8s ease-out;
+            position: relative;
+            z-index: 2;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .emoji-decoration {
+            display: inline-block;
+            animation: bounce 2s infinite;
+            font-size: 1.2em;
+        }
+        
+        .emoji-decoration:nth-child(2) {
+            animation-delay: 0.3s;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        h1 {
+            color: #764ba2;
+            font-size: 3em;
+            margin-bottom: 20px;
+            font-weight: 700;
+            line-height: 1.3;
+            animation: slideInLeft 0.8s ease-out;
+        }
+        
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .highlight {
+            color: #667eea;
+            font-size: 1.2em;
+            font-weight: 800;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            animation: expandWidth 1s ease-out 0.5s both;
+        }
+        
+        @keyframes expandWidth {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+        
+        .subtitle {
+            color: #555;
+            font-size: 1.4em;
+            margin-bottom: 30px;
+            font-weight: 500;
+            animation: slideInRight 0.8s ease-out 0.2s both;
+        }
+        
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .description {
+            color: #666;
+            font-size: 1.1em;
+            line-height: 1.9;
+            margin-bottom: 35px;
+            text-align: left;
+            animation: fadeIn 1s ease-out 0.4s both;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 40px 0;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+        
+        .stat-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 35px 30px;
+            border-radius: 20px;
+            flex: 1;
+            min-width: 220px;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            animation: scaleIn 0.6s ease-out both;
+        }
+        
+        .stat-box:nth-child(1) { animation-delay: 0.6s; }
+        .stat-box:nth-child(2) { animation-delay: 0.8s; }
+        
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.5);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        
+        .stat-box::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 70%);
+            transform: scale(0);
+            transition: transform 0.6s ease;
+        }
+        
+        .stat-box:hover::before {
+            transform: scale(1);
+        }
+        
+        .stat-box:hover {
+            transform: translateY(-15px) scale(1.05);
+            box-shadow: 0 20px 50px rgba(102, 126, 234, 0.5);
+        }
+        
+        .stat-number {
+            font-size: 3.2em;
+            font-weight: 800;
+            margin-bottom: 10px;
+            animation: countUp 2s ease-out 1s both;
+        }
+        
+        .stat-label {
+            font-size: 1.1em;
+            opacity: 0.95;
+            font-weight: 500;
+        }
+        
+        .benefits {
+            background: linear-gradient(135deg, #f8f9ff 0%, #e8ecff 100%);
+            padding: 40px;
+            border-radius: 25px;
+            margin: 40px 0;
+            animation: fadeIn 1s ease-out 1.2s both;
+        }
+        
+        .benefits h2 {
+            color: #764ba2;
+            margin-bottom: 30px;
+            font-size: 2em;
+            text-align: center;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .benefits h2::after {
+            content: '✨';
+            position: absolute;
+            right: -40px;
+            top: 0;
+            animation: sparkle 2s infinite;
+        }
+        
+        @keyframes sparkle {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.3); }
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .benefit-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            animation: slideUp 0.6s ease-out both;
+        }
+        
+        .benefit-card:nth-child(1) { animation-delay: 1.3s; }
+        .benefit-card:nth-child(2) { animation-delay: 1.4s; }
+        .benefit-card:nth-child(3) { animation-delay: 1.5s; }
+        .benefit-card:nth-child(4) { animation-delay: 1.6s; }
+        
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-8px) rotate(1deg);
+            box-shadow: 0 15px 35px rgba(102, 126, 234, 0.2);
+        }
+        
+        .benefit-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+            display: block;
+            animation: wiggle 2s infinite;
+        }
+        
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(5deg); }
+            75% { transform: rotate(-5deg); }
+        }
+        
+        .benefit-title {
+            color: #764ba2;
+            font-size: 1.2em;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .benefit-text {
+            color: #666;
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+        
+        .features {
+            background: #f8f9ff;
+            padding: 35px;
+            border-radius: 20px;
+            margin-top: 30px;
+            text-align: left;
+            animation: fadeIn 1s ease-out 1.8s both;
+        }
+        
+        .features h2 {
+            color: #764ba2;
+            margin-bottom: 25px;
+            font-size: 1.8em;
+            text-align: center;
+        }
+        
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            animation: slideInLeft 0.6s ease-out both;
+        }
+        
+        .feature-item:nth-child(1) { animation-delay: 1.9s; }
+        .feature-item:nth-child(2) { animation-delay: 2s; }
+        .feature-item:nth-child(3) { animation-delay: 2.1s; }
+        .feature-item:nth-child(4) { animation-delay: 2.2s; }
+        .feature-item:nth-child(5) { animation-delay: 2.3s; }
+        .feature-item:nth-child(6) { animation-delay: 2.4s; }
+        
+        .feature-icon {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5em;
+            flex-shrink: 0;
+            transition: all 0.3s ease;
+        }
+        
+        .feature-item:hover .feature-icon {
+            transform: rotate(360deg) scale(1.1);
+        }
+        
+        .feature-text {
+            color: #555;
+            font-size: 1em;
+            line-height: 1.5;
+            font-weight: 500;
+        }
+        
+        .cta-section {
+            margin-top: 45px;
+            animation: fadeIn 1s ease-out 2.5s both;
+        }
+        
+        .cta-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 20px 60px;
+            font-size: 1.3em;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        
+        .cta-button:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 20px 50px rgba(102, 126, 234, 0.6);
+        }
+        
+        .cta-button span {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .testimonial {
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe5ff 100%);
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 40px;
+            font-style: italic;
+            color: #555;
+            border-left: 5px solid #764ba2;
+            animation: fadeIn 1s ease-out 2.7s both;
+        }
+        
+        .testimonial-text {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            line-height: 1.7;
+        }
+        
+        .testimonial-author {
+            font-weight: 600;
+            color: #764ba2;
+            font-style: normal;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 25px;
+            }
+            
+            h1 {
+                font-size: 2.2em;
+            }
+            
+            .subtitle {
+                font-size: 1.1em;
+            }
+            
+            .stat-number {
+                font-size: 2.5em;
+            }
+            
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .shape {
+                display: none;
+            }
+        }
+    </style>
+
+    <link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+    <link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+    <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+    <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+</head>
+<body>
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+    
+    <div class="container">
+        <h1>
+            <span class="emoji-decoration">🎨</span>
+            Bienvenue dans l'univers magique du coloriage !
+            <span class="emoji-decoration">🖍️</span>
+        </h1>
+        
+        <p class="subtitle">La plus grande collection francophone de dessins à colorier</p>
+		
+        <div class="cta-section">
+            <a href="adresse.html" style="text-decoration: none;">
+                <button class="cta-button">
+                    <span>🚀 Commencer à explorer maintenant 🎨</span>
+                </button>
+            </a>
+            <p style="margin-top: 20px; color: #888; font-size: 0.95em;">
+                Rejoignez plus de 500 000 utilisateurs satisfaits
+            </p>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-box">
+                <div class="stat-number">39 116</div>
+                <div class="stat-label">Dessins à colorier gratuits</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">1 245</div>
+                <div class="stat-label">Catégories thématiques</div>
+            </div>
+        </div>
+        
+        <div class="description">
+            <p style="margin-bottom: 20px;">
+                Plongez dans une bibliothèque extraordinaire de <span class="highlight">39 116 dessins à colorier</span> soigneusement sélectionnés et organisés pour éveiller la créativité des petits artistes comme des grands passionnés ! Que vous soyez parent à la recherche d'activités ludiques et éducatives pour vos enfants, enseignant désireux d'enrichir vos supports pédagogiques, ou simplement amateur de coloriage thérapeutique, vous découvrirez ici un trésor inépuisable d'inspiration.
+            </p>
+            <p style="margin-bottom: 20px;">
+                Explorez nos <span class="highlight">1 245 catégories</span> thématiques minutieusement classées : des animaux adorables de la ferme et de la savane aux super-héros et personnages de dessins animés préférés des enfants, des princesses féeriques et licornes magiques aux dinosaures impressionnants, des véhicules de tous types aux paysages enchanteurs, des mandalas relaxants pour la méditation aux motifs géométriques complexes pour les plus expérimentés.
+            </p>
+            <p>
+                Chaque dessin est optimisé pour une <strong>impression parfaite en haute définition</strong>, prêt à être téléchargé en un simple clic et colorié selon vos envies avec feutres, crayons de couleur, aquarelle ou tout autre médium artistique de votre choix !
+            </p>
+        </div>
+        
+        <div class="benefits">
+            <h2>🌟 Pourquoi des milliers de familles nous font confiance</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <span class="benefit-icon">🎯</span>
+                    <div class="benefit-title">Pour tous les âges</div>
+                    <div class="benefit-text">Des coloriages simples pour les tout-petits aux designs complexes pour adultes. Chaque membre de la famille trouve son bonheur !</div>
+                </div>
+                <div class="benefit-card">
+                    <span class="benefit-icon">🧠</span>
+                    <div class="benefit-title">Développement & Créativité</div>
+                    <div class="benefit-text">Améliore la motricité fine, la concentration et l'expression artistique tout en s'amusant.</div>
+                </div>
+                <div class="benefit-card">
+                    <span class="benefit-icon">💰</span>
+                    <div class="benefit-title">100% Gratuit</div>
+                    <div class="benefit-text">Accès illimité à toute notre collection sans frais cachés, sans abonnement, sans publicités intrusives.</div>
+                </div>
+                <div class="benefit-card">
+                    <span class="benefit-icon">🌍</span>
+                    <div class="benefit-title">Écologique & Économique</div>
+                    <div class="benefit-text">Imprimez uniquement ce dont vous avez besoin, quand vous en avez besoin. Zéro gaspillage !</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="features">
+            <h2>✨ Des fonctionnalités pensées pour vous</h2>
+            <div class="feature-list">
+                <div class="feature-item">
+                    <div class="feature-icon">🖨️</div>
+                    <div class="feature-text">Format PDF haute qualité pour une impression nette</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">⚡</div>
+                    <div class="feature-text">Téléchargement instantané sans inscription</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔍</div>
+                    <div class="feature-text">Recherche intuitive et filtres avancés</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔄</div>
+                    <div class="feature-text">Nouveaux dessins ajoutés chaque semaine</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📱</div>
+                    <div class="feature-text">Accessible sur ordinateur, tablette et mobile</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">❤️</div>
+                    <div class="feature-text">Favoris et historique pour retrouver vos préférés</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="testimonial">
+            <div class="testimonial-text">
+                "Une ressource formidable ! Mes enfants adorent découvrir de nouveaux dessins chaque jour, et la qualité d'impression est parfaite. Merci pour ce magnifique travail !"
+            </div>
+            <div class="testimonial-author">— Sophie, maman de 3 enfants</div>
+        </div>
+        
+        <div class="cta-section">
+            <a href="adresse.html" style="text-decoration: none;">
+                <button class="cta-button">
+                    <span>🚀 Commencer à explorer maintenant 🎨</span>
+                </button>
+            </a>
+            <p style="margin-top: 20px; color: #888; font-size: 0.95em;">
+                Rejoignez plus de 500 000 utilisateurs satisfaits
+            </p>
+        </div>
+    </div>
+</body>
+</html>
